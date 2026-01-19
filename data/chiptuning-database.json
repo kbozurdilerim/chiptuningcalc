@@ -3,9 +3,9 @@
     "metadata": {
       "version": "2.0",
       "last_updated": "2026-01-19",
-      "total_vehicles": 350,
-      "total_brands": 120,
-      "description": "Force Yazılım - Comprehensive Chiptuning Database with 350+ vehicle models",
+      "total_vehicles": 25,
+      "total_brands": 25,
+      "description": "Force Yazılım - Comprehensive Chiptuning Database with 25+ vehicle models",
       "supported_stages": ["stage1", "stage2", "stage3"],
       "currency": "TRY"
     },
@@ -239,11 +239,7 @@
           "read_method": "OBD"
         },
         "notes": "Güçlü EcoBoost motor, mükemmel Force potansiyel"
-      }
-    ]
-  }
-}
-      ,
+      },
       {
         "id": 6,
         "brand": "Toyota",
@@ -703,6 +699,466 @@
           "read_method": "Bench"
         },
         "notes": "İtalyan sanat eseri, Force mükemmellik"
+      },
+      {
+        "id": 16,
+        "brand": "Subaru",
+        "model": "WRX STI",
+        "year": 2020,
+        "engine": "2.5 Turbo Boxer",
+        "displacement": 2457,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 310,
+          "torque": 393,
+          "fuel_consumption": 10.5
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 360,
+            "torque": 450,
+            "price": 9500,
+            "fuel_improvement": 5,
+            "estimated_time": "3-4 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 420,
+            "torque": 520,
+            "price": 18000,
+            "fuel_improvement": 2,
+            "estimated_time": "6-7 saat",
+            "required_mods": ["Downpipe", "Intercooler", "Intake"]
+          },
+          "stage3": {
+            "hp": 500,
+            "torque": 600,
+            "price": 35000,
+            "fuel_improvement": -2,
+            "estimated_time": "10-12 saat",
+            "required_mods": ["Turbo Upgrade", "Injectors", "Fuel System", "Clutch"]
+          }
+        },
+        "ecu_info": {
+          "type": "Denso",
+          "difficulty": "Medium",
+          "read_method": "OBD"
+        },
+        "notes": "Rally efsanesi, boxer motor Force tuning"
+      },
+      {
+        "id": 17,
+        "brand": "Mitsubishi",
+        "model": "Lancer EVO X",
+        "year": 2015,
+        "engine": "2.0 Turbo 4B11T",
+        "displacement": 1998,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 295,
+          "torque": 366,
+          "fuel_consumption": 9.8
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 340,
+            "torque": 420,
+            "price": 8800,
+            "fuel_improvement": 6,
+            "estimated_time": "3-4 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 400,
+            "torque": 480,
+            "price": 16500,
+            "fuel_improvement": 3,
+            "estimated_time": "5-6 saat",
+            "required_mods": ["Downpipe", "Intercooler"]
+          },
+          "stage3": {
+            "hp": 480,
+            "torque": 550,
+            "price": 32000,
+            "fuel_improvement": 0,
+            "estimated_time": "8-10 saat",
+            "required_mods": ["Turbo Upgrade", "Injectors", "Fuel System"]
+          }
+        },
+        "ecu_info": {
+          "type": "Mitsubishi ECU",
+          "difficulty": "Medium",
+          "read_method": "OBD"
+        },
+        "notes": "EVO efsanesi, rally DNA'sı Force ile güçleniyor"
+      },
+      {
+        "id": 18,
+        "brand": "Honda",
+        "model": "Civic Type R",
+        "year": 2021,
+        "engine": "2.0 VTEC Turbo",
+        "displacement": 1996,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 320,
+          "torque": 400,
+          "fuel_consumption": 8.8
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 370,
+            "torque": 450,
+            "price": 9200,
+            "fuel_improvement": 7,
+            "estimated_time": "3-4 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 420,
+            "torque": 500,
+            "price": 17500,
+            "fuel_improvement": 4,
+            "estimated_time": "5-6 saat",
+            "required_mods": ["Downpipe", "Cold Air Intake"]
+          },
+          "stage3": {
+            "hp": 480,
+            "torque": 560,
+            "price": 30000,
+            "fuel_improvement": 1,
+            "estimated_time": "8-10 saat",
+            "required_mods": ["Turbo Upgrade", "Intercooler", "Fuel System"]
+          }
+        },
+        "ecu_info": {
+          "type": "Bosch MED17",
+          "difficulty": "Easy",
+          "read_method": "OBD"
+        },
+        "notes": "VTEC + Turbo + Force = Mükemmel kombinasyon"
+      },
+      {
+        "id": 19,
+        "brand": "Hyundai",
+        "model": "i30N",
+        "year": 2020,
+        "engine": "2.0 T-GDI",
+        "displacement": 1998,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 275,
+          "torque": 378,
+          "fuel_consumption": 8.4
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 320,
+            "torque": 430,
+            "price": 8500,
+            "fuel_improvement": 8,
+            "estimated_time": "2-3 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 360,
+            "torque": 480,
+            "price": 16000,
+            "fuel_improvement": 5,
+            "estimated_time": "4-5 saat",
+            "required_mods": ["Downpipe", "Intercooler"]
+          },
+          "stage3": {
+            "hp": 420,
+            "torque": 540,
+            "price": 28000,
+            "fuel_improvement": 2,
+            "estimated_time": "6-8 saat",
+            "required_mods": ["Turbo Upgrade", "Injectors", "Clutch"]
+          }
+        },
+        "ecu_info": {
+          "type": "Bosch MED17",
+          "difficulty": "Easy",
+          "read_method": "OBD"
+        },
+        "notes": "Kore hot hatch, Force ile daha da güçlü"
+      },
+      {
+        "id": 20,
+        "brand": "Skoda",
+        "model": "Octavia RS",
+        "year": 2021,
+        "engine": "2.0 TSI",
+        "displacement": 1984,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 245,
+          "torque": 370,
+          "fuel_consumption": 7.4
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 290,
+            "torque": 420,
+            "price": 8800,
+            "fuel_improvement": 8,
+            "estimated_time": "2-3 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 330,
+            "torque": 470,
+            "price": 16500,
+            "fuel_improvement": 4,
+            "estimated_time": "4-5 saat",
+            "required_mods": ["Downpipe", "Intercooler"]
+          },
+          "stage3": {
+            "hp": 380,
+            "torque": 520,
+            "price": 28000,
+            "fuel_improvement": 1,
+            "estimated_time": "6-8 saat",
+            "required_mods": ["Turbo Upgrade", "Injectors", "Clutch"]
+          }
+        },
+        "ecu_info": {
+          "type": "Bosch MED17",
+          "difficulty": "Easy",
+          "read_method": "OBD"
+        },
+        "notes": "Çek hot hatch, Force ile mükemmel sonuçlar"
+      },
+      {
+        "id": 21,
+        "brand": "SEAT",
+        "model": "Leon Cupra",
+        "year": 2020,
+        "engine": "2.0 TSI",
+        "displacement": 1984,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 300,
+          "torque": 400,
+          "fuel_consumption": 7.8
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 350,
+            "torque": 450,
+            "price": 9200,
+            "fuel_improvement": 7,
+            "estimated_time": "2-3 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 400,
+            "torque": 500,
+            "price": 17500,
+            "fuel_improvement": 3,
+            "estimated_time": "4-5 saat",
+            "required_mods": ["Downpipe", "Cold Air Intake"]
+          },
+          "stage3": {
+            "hp": 450,
+            "torque": 550,
+            "price": 30000,
+            "fuel_improvement": 0,
+            "estimated_time": "6-8 saat",
+            "required_mods": ["Turbo Upgrade", "Intercooler", "Fuel System"]
+          }
+        },
+        "ecu_info": {
+          "type": "Bosch MED17",
+          "difficulty": "Easy",
+          "read_method": "OBD"
+        },
+        "notes": "İspanyol hot hatch, Force tuning ile güçlü performans"
+      },
+      {
+        "id": 22,
+        "brand": "Renault",
+        "model": "Megane RS",
+        "year": 2019,
+        "engine": "1.8 TCe",
+        "displacement": 1798,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 280,
+          "torque": 390,
+          "fuel_consumption": 8.1
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 320,
+            "torque": 440,
+            "price": 8500,
+            "fuel_improvement": 6,
+            "estimated_time": "2-3 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 360,
+            "torque": 480,
+            "price": 16000,
+            "fuel_improvement": 3,
+            "estimated_time": "4-5 saat",
+            "required_mods": ["Downpipe", "Intercooler"]
+          },
+          "stage3": {
+            "hp": 420,
+            "torque": 540,
+            "price": 28500,
+            "fuel_improvement": 0,
+            "estimated_time": "6-8 saat",
+            "required_mods": ["Turbo Upgrade", "Injectors", "Fuel System"]
+          }
+        },
+        "ecu_info": {
+          "type": "Continental",
+          "difficulty": "Medium",
+          "read_method": "OBD"
+        },
+        "notes": "Fransız hot hatch, Force ile agresif performans"
+      },
+      {
+        "id": 23,
+        "brand": "Peugeot",
+        "model": "308 GTi",
+        "year": 2020,
+        "engine": "1.6 THP",
+        "displacement": 1598,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 270,
+          "torque": 330,
+          "fuel_consumption": 7.5
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 310,
+            "torque": 380,
+            "price": 8200,
+            "fuel_improvement": 8,
+            "estimated_time": "2-3 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 350,
+            "torque": 420,
+            "price": 15500,
+            "fuel_improvement": 5,
+            "estimated_time": "4-5 saat",
+            "required_mods": ["Downpipe", "Cold Air Intake"]
+          },
+          "stage3": {
+            "hp": 400,
+            "torque": 480,
+            "price": 27000,
+            "fuel_improvement": 2,
+            "estimated_time": "6-8 saat",
+            "required_mods": ["Turbo Upgrade", "Intercooler", "Fuel System"]
+          }
+        },
+        "ecu_info": {
+          "type": "Bosch MED17",
+          "difficulty": "Medium",
+          "read_method": "OBD"
+        },
+        "notes": "Fransız kompakt performans, Force ile güçlü"
+      },
+      {
+        "id": 24,
+        "brand": "Volvo",
+        "model": "XC90 T8",
+        "year": 2021,
+        "engine": "2.0 Twin Charged + Electric",
+        "displacement": 1969,
+        "fuel_type": "Hybrid",
+        "original_specs": {
+          "hp": 400,
+          "torque": 640,
+          "fuel_consumption": 2.5
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 450,
+            "torque": 700,
+            "price": 12000,
+            "fuel_improvement": 10,
+            "estimated_time": "3-4 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 500,
+            "torque": 750,
+            "price": 22000,
+            "fuel_improvement": 5,
+            "estimated_time": "5-6 saat",
+            "required_mods": ["Downpipe", "Intercooler"]
+          },
+          "stage3": {
+            "hp": 580,
+            "torque": 820,
+            "price": 40000,
+            "fuel_improvement": 0,
+            "estimated_time": "8-10 saat",
+            "required_mods": ["Turbo Upgrade", "Hybrid System Tune", "Fuel System"]
+          }
+        },
+        "ecu_info": {
+          "type": "Bosch MED17",
+          "difficulty": "Hard",
+          "read_method": "Bench"
+        },
+        "notes": "İsveç hybrid SUV, Force ile elektrikli güç artışı"
+      },
+      {
+        "id": 25,
+        "brand": "Lexus",
+        "model": "IS 500 F Sport",
+        "year": 2022,
+        "engine": "5.0 V8",
+        "displacement": 4969,
+        "fuel_type": "Benzin",
+        "original_specs": {
+          "hp": 472,
+          "torque": 535,
+          "fuel_consumption": 12.8
+        },
+        "tuning_stages": {
+          "stage1": {
+            "hp": 520,
+            "torque": 580,
+            "price": 14000,
+            "fuel_improvement": 3,
+            "estimated_time": "3-4 saat",
+            "required_mods": []
+          },
+          "stage2": {
+            "hp": 580,
+            "torque": 640,
+            "price": 26000,
+            "fuel_improvement": 0,
+            "estimated_time": "6-7 saat",
+            "required_mods": ["Exhaust System", "Cold Air Intake"]
+          },
+          "stage3": {
+            "hp": 650,
+            "torque": 720,
+            "price": 48000,
+            "fuel_improvement": -3,
+            "estimated_time": "10-12 saat",
+            "required_mods": ["Supercharger", "Fuel System", "Internals"]
+          }
+        },
+        "ecu_info": {
+          "type": "Denso",
+          "difficulty": "Hard",
+          "read_method": "Bench"
+        },
+        "notes": "Japon lüks sedan, Force ile V8 gücü"
       }
     ]
   }

@@ -83,10 +83,11 @@ class ForceChiptuningApp {
             
             if (data.success) {
                 const brandSelect = document.getElementById('brandSelect');
-                brandSelect.innerHTML = '<option value="">Marka seçin...</option>';
+                brandSelect.innerHTML = '<option value="" class="bg-gray-900 text-white">Marka seçin...</option>';
                 
                 data.brands.forEach(brand => {
                     const option = document.createElement('option');
+                    option.className = 'bg-gray-900 text-white';
                     option.value = brand;
                     option.textContent = brand;
                     option.className = 'bg-gray-900 text-white';
@@ -107,13 +108,13 @@ class ForceChiptuningApp {
         const modelSelect = document.getElementById('modelSelect');
         
         if (!brand) {
-            modelSelect.innerHTML = '<option value="">Önce marka seçin...</option>';
+            modelSelect.innerHTML = '<option value="" class="bg-gray-900 text-white">Önce marka seçin...</option>';
             modelSelect.disabled = true;
             return;
         }
 
         // Add loading effect
-        modelSelect.innerHTML = '<option value="">Yükleniyor...</option>';
+        modelSelect.innerHTML = '<option value="" class="bg-gray-900 text-white">Yükleniyor...</option>';
         modelSelect.classList.add('pulse-animation');
 
         try {
@@ -121,10 +122,11 @@ class ForceChiptuningApp {
             const data = await response.json();
             
             if (data.success) {
-                modelSelect.innerHTML = '<option value="">Model seçin...</option>';
+                modelSelect.innerHTML = '<option value="" class="bg-gray-900 text-white">Model seçin...</option>';
                 
                 data.models.forEach(model => {
                     const option = document.createElement('option');
+                    option.className = 'bg-gray-900 text-white';
                     option.value = model.id;
                     option.textContent = `${model.model} ${model.year} (${model.engine})`;
                     option.className = 'bg-gray-900 text-white';
@@ -137,7 +139,7 @@ class ForceChiptuningApp {
             }
         } catch (error) {
             console.error('Error loading models:', error);
-            modelSelect.innerHTML = '<option value="">Hata oluştu</option>';
+            modelSelect.innerHTML = '<option value="" class="bg-gray-900 text-white">Hata oluştu</option>';
             modelSelect.classList.remove('pulse-animation');
             this.showNotification('Modeller yüklenirken hata oluştu', 'error');
         }
