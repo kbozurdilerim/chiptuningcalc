@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  chiptuning-app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data:ro
+    restart: unless-stopped
+    container_name: chiptuning-calculator
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - chiptuning-app
+    restart: unless-stopped
+    container_name: chiptuning-nginx
