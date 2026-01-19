@@ -1,7 +1,19 @@
 class ForceChiptuningApp {
     constructor() {
         this.selectedVehicle = null;
+        this.basePath = this.getBasePath();
         this.init();
+    }
+
+    getBasePath() {
+        // Detect if running under a subpath
+        const path = window.location.pathname;
+        if (path.startsWith('/chiptuning')) {
+            return '/chiptuning';
+        } else if (path.startsWith('/force')) {
+            return '/force';
+        }
+        return '';
     }
 
     async init() {
@@ -66,7 +78,7 @@ class ForceChiptuningApp {
 
     async loadBrands() {
         try {
-            const response = await fetch('/api/brands');
+            const response = await fetch(`${this.basePath}/api/brands`);
             const data = await response.json();
             
             if (data.success) {
@@ -104,7 +116,7 @@ class ForceChiptuningApp {
         modelSelect.classList.add('pulse-animation');
 
         try {
-            const response = await fetch(`/api/models/${encodeURIComponent(brand)}`);
+            const response = await fetch(`${this.basePath}/api/models/${encodeURIComponent(brand)}`);
             const data = await response.json();
             
             if (data.success) {
@@ -151,7 +163,7 @@ class ForceChiptuningApp {
         }
 
         try {
-            const response = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
+            const response = await fetch(`${this.basePath}/api/search?q=${encodeURIComponent(query)}`);
             const data = await response.json();
             
             if (data.success && data.results.length > 0) {
@@ -212,7 +224,7 @@ class ForceChiptuningApp {
             `;
             vehicleInfo.classList.remove('hidden');
 
-            const response = await fetch(`/api/vehicle/${vehicleId}`);
+            const response = await fetch(`${this.basePath}/api/vehicle/${vehicleId}`);
             const data = await response.json();
             
             if (data.success) {
@@ -401,7 +413,7 @@ class ForceChiptuningApp {
 
     async loadStats() {
         try {
-            const response = await fetch('/api/stats');
+            const response = await fetch(`${this.basePath}/api/stats`);
             const data = await response.json();
             
             if (data.success) {
