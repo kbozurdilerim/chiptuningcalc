@@ -89,6 +89,7 @@ class ForceChiptuningApp {
                     const option = document.createElement('option');
                     option.value = brand;
                     option.textContent = brand;
+                    option.className = 'bg-gray-900 text-white';
                     brandSelect.appendChild(option);
                 });
 
@@ -126,6 +127,7 @@ class ForceChiptuningApp {
                     const option = document.createElement('option');
                     option.value = model.id;
                     option.textContent = `${model.model} ${model.year} (${model.engine})`;
+                    option.className = 'bg-gray-900 text-white';
                     modelSelect.appendChild(option);
                 });
                 

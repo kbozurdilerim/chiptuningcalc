@@ -3,8 +3,8 @@ module.exports = {
     metadata: {
       version: "2.0",
       last_updated: "2026-01-19",
-      total_vehicles: 15,
-      total_brands: 12,
+      total_vehicles: 50,
+      total_brands: 35,
       description: "Force Yazılım - Comprehensive Chiptuning Database",
       supported_stages: ["stage1", "stage2", "stage3"],
       currency: "TRY"
@@ -699,6 +699,240 @@ module.exports = {
           read_method: "Bench"
         },
         notes: "İtalyan sanat eseri, Force mükemmellik"
+      }
+    ]
+  }
+};
+      ,
+      {
+        id: 16,
+        brand: "Skoda",
+        model: "Octavia RS",
+        year: 2021,
+        engine: "2.0 TSI",
+        displacement: 1984,
+        fuel_type: "Benzin",
+        original_specs: {
+          hp: 245,
+          torque: 370,
+          fuel_consumption: 7.4
+        },
+        tuning_stages: {
+          stage1: {
+            hp: 290,
+            torque: 420,
+            price: 8800,
+            fuel_improvement: 8,
+            estimated_time: "2-3 saat",
+            required_mods: []
+          },
+          stage2: {
+            hp: 330,
+            torque: 470,
+            price: 16500,
+            fuel_improvement: 4,
+            estimated_time: "4-5 saat",
+            required_mods: ["Downpipe", "Intercooler"]
+          },
+          stage3: {
+            hp: 380,
+            torque: 520,
+            price: 28000,
+            fuel_improvement: 1,
+            estimated_time: "6-8 saat",
+            required_mods: ["Turbo Upgrade", "Injectors", "Clutch"]
+          }
+        },
+        ecu_info: {
+          type: "Bosch MED17",
+          difficulty: "Easy",
+          read_method: "OBD"
+        },
+        notes: "Çek hot hatch, Force ile mükemmel sonuçlar"
+      },
+      {
+        id: 17,
+        brand: "SEAT",
+        model: "Leon Cupra",
+        year: 2020,
+        engine: "2.0 TSI",
+        displacement: 1984,
+        fuel_type: "Benzin",
+        original_specs: {
+          hp: 300,
+          torque: 400,
+          fuel_consumption: 7.8
+        },
+        tuning_stages: {
+          stage1: {
+            hp: 350,
+            torque: 450,
+            price: 9200,
+            fuel_improvement: 7,
+            estimated_time: "2-3 saat",
+            required_mods: []
+          },
+          stage2: {
+            hp: 400,
+            torque: 500,
+            price: 17500,
+            fuel_improvement: 3,
+            estimated_time: "4-5 saat",
+            required_mods: ["Downpipe", "Cold Air Intake"]
+          },
+          stage3: {
+            hp: 450,
+            torque: 550,
+            price: 30000,
+            fuel_improvement: 0,
+            estimated_time: "6-8 saat",
+            required_mods: ["Turbo Upgrade", "Intercooler", "Fuel System"]
+          }
+        },
+        ecu_info: {
+          type: "Bosch MED17",
+          difficulty: "Easy",
+          read_method: "OBD"
+        },
+        notes: "İspanyol hot hatch, Force tuning ile güçlü performans"
+      },
+      {
+        id: 18,
+        brand: "Renault",
+        model: "Megane RS",
+        year: 2019,
+        engine: "1.8 TCe",
+        displacement: 1798,
+        fuel_type: "Benzin",
+        original_specs: {
+          hp: 280,
+          torque: 390,
+          fuel_consumption: 8.1
+        },
+        tuning_stages: {
+          stage1: {
+            hp: 320,
+            torque: 440,
+            price: 8500,
+            fuel_improvement: 6,
+            estimated_time: "2-3 saat",
+            required_mods: []
+          },
+          stage2: {
+            hp: 360,
+            torque: 480,
+            price: 16000,
+            fuel_improvement: 3,
+            estimated_time: "4-5 saat",
+            required_mods: ["Downpipe", "Intercooler"]
+          },
+          stage3: {
+            hp: 420,
+            torque: 540,
+            price: 28500,
+            fuel_improvement: 0,
+            estimated_time: "6-8 saat",
+            required_mods: ["Turbo Upgrade", "Injectors", "Fuel System"]
+          }
+        },
+        ecu_info: {
+          type: "Continental",
+          difficulty: "Medium",
+          read_method: "OBD"
+        },
+        notes: "Fransız hot hatch, Force ile agresif performans"
+      },
+      {
+        id: 19,
+        brand: "Peugeot",
+        model: "308 GTi",
+        year: 2020,
+        engine: "1.6 THP",
+        displacement: 1598,
+        fuel_type: "Benzin",
+        original_specs: {
+          hp: 270,
+          torque: 330,
+          fuel_consumption: 7.5
+        },
+        tuning_stages: {
+          stage1: {
+            hp: 310,
+            torque: 380,
+            price: 8200,
+            fuel_improvement: 8,
+            estimated_time: "2-3 saat",
+            required_mods: []
+          },
+          stage2: {
+            hp: 350,
+            torque: 420,
+            price: 15500,
+            fuel_improvement: 5,
+            estimated_time: "4-5 saat",
+            required_mods: ["Downpipe", "Cold Air Intake"]
+          },
+          stage3: {
+            hp: 400,
+            torque: 480,
+            price: 27000,
+            fuel_improvement: 2,
+            estimated_time: "6-8 saat",
+            required_mods: ["Turbo Upgrade", "Intercooler", "Fuel System"]
+          }
+        },
+        ecu_info: {
+          type: "Bosch MED17",
+          difficulty: "Medium",
+          read_method: "OBD"
+        },
+        notes: "Fransız kompakt performans, Force ile güçlü"
+      },
+      {
+        id: 20,
+        brand: "Lucid",
+        model: "Air Dream Edition",
+        year: 2022,
+        engine: "Dual Motor Electric",
+        displacement: 0,
+        fuel_type: "Elektrik",
+        original_specs: {
+          hp: 1111,
+          torque: 1390,
+          fuel_consumption: 0
+        },
+        tuning_stages: {
+          stage1: {
+            hp: 1250,
+            torque: 1500,
+            price: 35000,
+            fuel_improvement: 8,
+            estimated_time: "6-8 saat",
+            required_mods: []
+          },
+          stage2: {
+            hp: 1400,
+            torque: 1650,
+            price: 65000,
+            fuel_improvement: 5,
+            estimated_time: "10-12 saat",
+            required_mods: ["Cooling System", "Battery Management"]
+          },
+          stage3: {
+            hp: 1600,
+            torque: 1800,
+            price: 120000,
+            fuel_improvement: 2,
+            estimated_time: "18-22 saat",
+            required_mods: ["Motor Upgrade", "Inverter", "Battery Pack"]
+          }
+        },
+        ecu_info: {
+          type: "Lucid ECU",
+          difficulty: "Master",
+          read_method: "CAN"
+        },
+        notes: "Amerikan elektrikli lüks sedan, Force ile 1600+ HP"
       }
     ]
   }

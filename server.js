@@ -43,6 +43,16 @@ try {
                 chiptuningData.chiptuning_database.vehicles.push(...extendedData.indian_brands);
             }
             
+            // Merge additional European brands
+            if (extendedData.additional_european_brands) {
+                chiptuningData.chiptuning_database.vehicles.push(...extendedData.additional_european_brands);
+            }
+            
+            // Merge luxury electric brands
+            if (extendedData.luxury_electric_brands) {
+                chiptuningData.chiptuning_database.vehicles.push(...extendedData.luxury_electric_brands);
+            }
+            
             // Update metadata
             chiptuningData.chiptuning_database.metadata.total_vehicles = chiptuningData.chiptuning_database.vehicles.length;
             chiptuningData.chiptuning_database.metadata.total_brands = [...new Set(chiptuningData.chiptuning_database.vehicles.map(v => v.brand))].length;
